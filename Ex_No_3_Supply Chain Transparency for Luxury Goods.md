@@ -1,20 +1,23 @@
-# Aim:
-To develop a smart contract that tracks the supply chain of luxury goods, ensuring authenticity.
-# Algorithm:
-The manufacturer records product creation details on-chain.
+# Supply_Chain_Transparency_for_Luxury_Goods
 
+## Name: THANGAADHAVAN S
 
-The product moves through different supply chain checkpoints.
+## Reg.no: 212225240168
 
+## Aim
 
-The ownership of the product can be transferred securely.
+To develop a smart contract that tracks the supply chain of luxury goods, ensuring product authenticity and transparency using blockchain technology.
 
+## Algorithm
 
-Buyers can verify the product’s authenticity.
+1. The manufacturer records product creation details on the blockchain.
+2. The product moves through different supply chain checkpoints.
+3. The ownership of the product can be transferred securely.
+4. Buyers can verify the product's authenticity using its unique product ID.
 
+## Program
 
-# Program:
-```
+```solidity
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
 
@@ -48,21 +51,24 @@ contract LuxurySupplyChain {
     }
 }
 ```
-# Expected Output:
-A luxury good (e.g., a Rolex watch) is registered on-chain.
 
+## Expected Output
 
-Ownership is transferred at every checkpoint.
+- A luxury good (e.g., a Rolex watch) is registered on the blockchain.
+- Ownership is transferred securely at every checkpoint.
+- Buyers can verify the product's authenticity before purchasing.
 
+### Output Screenshot
 
-Buyers can check the authenticity before purchasing.
+![Luxury Supply Chain Output](https://github.com/RajathuraiK/Supply_Chain_Transparency_for_Luxury_Goods/raw/main/output-01.png)
 
+## High-Level Overview
 
-# High-Level Overview:
-Helps prevent counterfeit luxury goods.
+- Helps prevent counterfeit luxury goods.
+- Provides transparency in the supply chain.
+- Ensures secure ownership transfers.
+- Demonstrates real-world blockchain applications.
 
+## RESULT
 
-Teaches real-world supply chain use cases.
-
-# RESULT : 
-
+Hence, the smart contract for tracking the supply chain of luxury goods and ensuring product authenticity was successfully developed and executed.
